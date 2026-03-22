@@ -2840,3 +2840,171 @@ nvcounter-val:	1
 cert-pkg:	cert/ICVSBContent.crt
 2023-12-06 17:06:38,415 - **** Creating Content Certificate ****
 2023-12-06 17:06:38,422 - **** Certificate file (context) creation has been completed successfully ****
+2026-02-22 19:49:02,018 - Content Certificate Generation Utility started (Logging to sb_content_cert.log)
+2026-02-22 19:49:02,018 - Parsing config file: cert/cfg/ICVSBContent.cfg
+2026-02-22 19:49:02,018 - Parsed config items:
+cert-keypair:	cert/key/ICVSBContent.pem
+cert-keypair-pwd:	cert/key/ICVSBContent.pwd
+load-verify-scheme:	0
+crypto-type:	0
+aes-ce-id:	0
+aes-enc-key:	cert/key/KCEICV.txt
+images-table:	cert/Images.txt
+nvcounter-val:	1
+cert-pkg:	cert/ICVSBContent.crt
+2026-02-22 19:49:02,018 - **** Creating Content Certificate ****
+2026-02-22 19:49:02,037 - **** Certificate file (context) creation has been completed successfully ****
+2026-02-22 19:49:04,573 - Content Certificate Generation Utility started (Logging to sb_content_cert.log)
+2026-02-22 19:49:04,573 - Parsing config file: cert/cfg/ICVSBContent.cfg
+2026-02-22 19:49:04,573 - Parsed config items:
+cert-keypair:	cert/key/ICVSBContent.pem
+cert-keypair-pwd:	cert/key/ICVSBContent.pwd
+load-verify-scheme:	0
+crypto-type:	0
+aes-ce-id:	0
+aes-enc-key:	cert/key/KCEICV.txt
+images-table:	cert/Images.txt
+nvcounter-val:	1
+cert-pkg:	cert/ICVSBContent.crt
+2026-02-22 19:49:04,573 - **** Creating Content Certificate ****
+2026-02-22 19:49:04,593 - **** Certificate file (context) creation has been completed successfully ****
+2026-02-22 19:49:07,545 - Content Certificate Generation Utility started (Logging to sb_content_cert.log)
+2026-02-22 19:49:07,545 - Parsing config file: cert/cfg/ICVSBContent.cfg
+2026-02-22 19:49:07,546 - Parsed config items:
+cert-keypair:	cert/key/ICVSBContent.pem
+cert-keypair-pwd:	cert/key/ICVSBContent.pwd
+load-verify-scheme:	0
+crypto-type:	0
+aes-ce-id:	0
+aes-enc-key:	cert/key/KCEICV.txt
+images-table:	cert/Images.txt
+nvcounter-val:	1
+cert-pkg:	cert/ICVSBContent.crt
+2026-02-22 19:49:07,546 - **** Creating Content Certificate ****
+2026-02-22 19:49:07,566 - **** Certificate file (context) creation has been completed successfully ****
+2026-02-22 19:49:10,118 - Content Certificate Generation Utility started (Logging to sb_content_cert.log)
+2026-02-22 19:49:10,118 - Parsing config file: cert/cfg/ICVSBContent.cfg
+2026-02-22 19:49:10,119 - Parsed config items:
+cert-keypair:	cert/key/ICVSBContent.pem
+cert-keypair-pwd:	cert/key/ICVSBContent.pwd
+load-verify-scheme:	0
+crypto-type:	0
+aes-ce-id:	0
+aes-enc-key:	cert/key/KCEICV.txt
+images-table:	cert/Images.txt
+nvcounter-val:	1
+cert-pkg:	cert/ICVSBContent.crt
+2026-02-22 19:49:10,119 - **** Creating Content Certificate ****
+2026-02-22 19:49:10,138 - **** Certificate file (context) creation has been completed successfully ****
+2026-02-22 19:49:12,976 - Content Certificate Generation Utility started (Logging to sb_content_cert.log)
+2026-02-22 19:49:12,977 - Parsing config file: cert/cfg/ICVSBContent.cfg
+2026-02-22 19:49:12,977 - Parsed config items:
+cert-keypair:	cert/key/ICVSBContent.pem
+cert-keypair-pwd:	cert/key/ICVSBContent.pwd
+load-verify-scheme:	0
+crypto-type:	0
+aes-ce-id:	0
+aes-enc-key:	cert/key/KCEICV.txt
+images-table:	cert/Images.txt
+nvcounter-val:	1
+cert-pkg:	cert/ICVSBContent.crt
+2026-02-22 19:49:12,977 - **** Creating Content Certificate ****
+2026-02-22 19:49:12,997 - **** Certificate file (context) creation has been completed successfully ****
+2026-02-22 19:49:15,578 - Content Certificate Generation Utility started (Logging to sb_content_cert.log)
+2026-02-22 19:49:15,578 - Parsing config file: cert/cfg/ICVSBContent.cfg
+2026-02-22 19:49:15,579 - Parsed config items:
+cert-keypair:	cert/key/ICVSBContent.pem
+cert-keypair-pwd:	cert/key/ICVSBContent.pwd
+load-verify-scheme:	0
+crypto-type:	0
+aes-ce-id:	0
+aes-enc-key:	cert/key/KCEICV.txt
+images-table:	cert/Images.txt
+nvcounter-val:	1
+cert-pkg:	cert/ICVSBContent.crt
+2026-02-22 19:49:15,579 - **** Creating Content Certificate ****
+2026-02-22 19:49:15,599 - **** Certificate file (context) creation has been completed successfully ****
+2026-03-21 13:12:53,328 - Content Certificate Generation Utility started (Logging to sb_content_cert.log)
+2026-03-21 13:12:53,329 - Parsing config file: cert/cfg/ICVSBContent.cfg
+2026-03-21 13:12:53,329 - Parsed config items:
+cert-keypair:	cert/key/ICVSBContent.pem
+cert-keypair-pwd:	cert/key/ICVSBContent.pwd
+load-verify-scheme:	0
+crypto-type:	0
+aes-ce-id:	0
+aes-enc-key:	cert/key/KCEICV.txt
+images-table:	cert/Images.txt
+nvcounter-val:	1
+cert-pkg:	cert/ICVSBContent.crt
+2026-03-21 13:12:53,329 - **** Creating Content Certificate ****
+2026-03-21 13:12:53,350 - **** Certificate file (context) creation has been completed successfully ****
+2026-03-21 13:12:55,938 - Content Certificate Generation Utility started (Logging to sb_content_cert.log)
+2026-03-21 13:12:55,938 - Parsing config file: cert/cfg/ICVSBContent.cfg
+2026-03-21 13:12:55,938 - Parsed config items:
+cert-keypair:	cert/key/ICVSBContent.pem
+cert-keypair-pwd:	cert/key/ICVSBContent.pwd
+load-verify-scheme:	0
+crypto-type:	0
+aes-ce-id:	0
+aes-enc-key:	cert/key/KCEICV.txt
+images-table:	cert/Images.txt
+nvcounter-val:	1
+cert-pkg:	cert/ICVSBContent.crt
+2026-03-21 13:12:55,938 - **** Creating Content Certificate ****
+2026-03-21 13:12:55,959 - **** Certificate file (context) creation has been completed successfully ****
+2026-03-21 13:12:58,570 - Content Certificate Generation Utility started (Logging to sb_content_cert.log)
+2026-03-21 13:12:58,570 - Parsing config file: cert/cfg/ICVSBContent.cfg
+2026-03-21 13:12:58,570 - Parsed config items:
+cert-keypair:	cert/key/ICVSBContent.pem
+cert-keypair-pwd:	cert/key/ICVSBContent.pwd
+load-verify-scheme:	0
+crypto-type:	0
+aes-ce-id:	0
+aes-enc-key:	cert/key/KCEICV.txt
+images-table:	cert/Images.txt
+nvcounter-val:	1
+cert-pkg:	cert/ICVSBContent.crt
+2026-03-21 13:12:58,570 - **** Creating Content Certificate ****
+2026-03-21 13:12:58,591 - **** Certificate file (context) creation has been completed successfully ****
+2026-03-21 13:13:01,160 - Content Certificate Generation Utility started (Logging to sb_content_cert.log)
+2026-03-21 13:13:01,160 - Parsing config file: cert/cfg/ICVSBContent.cfg
+2026-03-21 13:13:01,161 - Parsed config items:
+cert-keypair:	cert/key/ICVSBContent.pem
+cert-keypair-pwd:	cert/key/ICVSBContent.pwd
+load-verify-scheme:	0
+crypto-type:	0
+aes-ce-id:	0
+aes-enc-key:	cert/key/KCEICV.txt
+images-table:	cert/Images.txt
+nvcounter-val:	1
+cert-pkg:	cert/ICVSBContent.crt
+2026-03-21 13:13:01,161 - **** Creating Content Certificate ****
+2026-03-21 13:13:01,182 - **** Certificate file (context) creation has been completed successfully ****
+2026-03-21 13:13:04,082 - Content Certificate Generation Utility started (Logging to sb_content_cert.log)
+2026-03-21 13:13:04,082 - Parsing config file: cert/cfg/ICVSBContent.cfg
+2026-03-21 13:13:04,083 - Parsed config items:
+cert-keypair:	cert/key/ICVSBContent.pem
+cert-keypair-pwd:	cert/key/ICVSBContent.pwd
+load-verify-scheme:	0
+crypto-type:	0
+aes-ce-id:	0
+aes-enc-key:	cert/key/KCEICV.txt
+images-table:	cert/Images.txt
+nvcounter-val:	1
+cert-pkg:	cert/ICVSBContent.crt
+2026-03-21 13:13:04,083 - **** Creating Content Certificate ****
+2026-03-21 13:13:04,104 - **** Certificate file (context) creation has been completed successfully ****
+2026-03-21 13:13:06,691 - Content Certificate Generation Utility started (Logging to sb_content_cert.log)
+2026-03-21 13:13:06,691 - Parsing config file: cert/cfg/ICVSBContent.cfg
+2026-03-21 13:13:06,691 - Parsed config items:
+cert-keypair:	cert/key/ICVSBContent.pem
+cert-keypair-pwd:	cert/key/ICVSBContent.pwd
+load-verify-scheme:	0
+crypto-type:	0
+aes-ce-id:	0
+aes-enc-key:	cert/key/KCEICV.txt
+images-table:	cert/Images.txt
+nvcounter-val:	1
+cert-pkg:	cert/ICVSBContent.crt
+2026-03-21 13:13:06,692 - **** Creating Content Certificate ****
+2026-03-21 13:13:06,713 - **** Certificate file (context) creation has been completed successfully ****

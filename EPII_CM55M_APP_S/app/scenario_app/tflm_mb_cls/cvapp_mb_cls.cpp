@@ -40,8 +40,8 @@
 #define INPUT_IMAGE_CHANNELS 3
 
 
-#define MB_CLS_INPUT_TENSOR_WIDTH   224
-#define MB_CLS_INPUT_TENSOR_HEIGHT  224
+#define MB_CLS_INPUT_TENSOR_WIDTH   192
+#define MB_CLS_INPUT_TENSOR_HEIGHT  192
 #define MB_CLS_INPUT_TENSOR_CHANNEL INPUT_IMAGE_CHANNELS
 
 
@@ -70,7 +70,7 @@ using namespace std;
 
 namespace {
 
-constexpr int tensor_arena_size = 450*1024;
+constexpr int tensor_arena_size = 1200*1024;
 
 static uint32_t tensor_arena=0;
 
@@ -258,7 +258,8 @@ int cv_mb_cls_run(struct_yolov8_ob_algoResult *algoresult_yolov8n_ob) {
 
 
 
-		std::string cifar10_labels[] = {"airplane", "automobile", "bird", "cat", "deer", "dog", "frog", "horse", "ship", "truck"};
+		static const int NUM_CLASSES = 5;
+		std::string class_labels[] = {"bare", "low", "medium", "high", "overgrown"};
 
 		float output_scale = ((TfLiteAffineQuantization*)(mb_cls_output->quantization.params))->scale->data[0];
 		int output_zeropoint = ((TfLiteAffineQuantization*)(mb_cls_output->quantization.params))->zero_point->data[0];
@@ -270,7 +271,7 @@ int cv_mb_cls_run(struct_yolov8_ob_algoResult *algoresult_yolov8n_ob) {
 		algoresult_yolov8n_ob->obr[0].bbox.width = img_w;
 		algoresult_yolov8n_ob->obr[0].bbox.height = img_h;
 
-		for(int i=1 ; i<10 ; i++)
+		for(int i=1 ; i<NUM_CLASSES ; i++)
 		{
  			float cond1 = ((float)mb_cls_output->data.int8[i] - (float)output_zeropoint) * output_scale;
 			float cond2 = algoresult_yolov8n_ob->obr[0].confidence;
@@ -280,7 +281,9 @@ int cv_mb_cls_run(struct_yolov8_ob_algoResult *algoresult_yolov8n_ob) {
 				algoresult_yolov8n_ob->obr[0].confidence = cond1;
 			}
 		}
-		xprintf("Result is %s\n",cifar10_labels[algoresult_yolov8n_ob->obr[0].class_idx].c_str());
+		xprintf("Vegetation: %s (confidence: %d%%)\n",
+			class_labels[algoresult_yolov8n_ob->obr[0].class_idx].c_str(),
+			(int)(algoresult_yolov8n_ob->obr[0].confidence * 100));
     }
 	
 

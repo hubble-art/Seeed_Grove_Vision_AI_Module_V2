@@ -696,7 +696,7 @@ static void dp_app_cv_mb_cls_eventhdl_cb(EVT_INDEX_E event)
 	case EVT_INDEX_XDMA_FRAME_READY:
 		g_cur_jpegenc_frame++;
     	g_frame_ready = 1;
-		dbg_printf(DBG_LESS_INFO, "SENSORDPLIB_STATUS_XDMA_FRAME_READY %d \n", g_cur_jpegenc_frame);
+		// dbg_printf(DBG_LESS_INFO, "SENSORDPLIB_STATUS_XDMA_FRAME_READY %d \n", g_cur_jpegenc_frame);
 		break;
 
 	case EVT_INDEX_SENSOR_RTC_FIRE:
